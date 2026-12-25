@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8" /><title>AURA Control, muestra del panel</title>
+<html lang="es"><head><meta charset="utf-8" /><meta name="copyright" content="© 2026 Trinova Studio. Todos los derechos reservados." /><!-- Copyright (c) 2026 Trinova Studio. Prohibida su copia sin autorizacion por escrito. --><title>AURA Control, muestra del panel</title>
 <meta name="claude:search" content="Muestra del panel de administración de una tienda de ropa, con datos de prueba: resumen de ventas, pedidos, productos, drops, clientes, presupuestos, facturas, lista de espera y ajustes. Se recorre con un menú negro lateral; los formularios no guardan. También: backoffice, dashboard de ecommerce." />
 <meta name="robots" content="noindex" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="stylesheet" href="estilo.css" />
 <style>:root{color-scheme:light}body{background:#fff}#dice{position:fixed;left:50%;bottom:1.2rem;translate:-50% 0;z-index:60;background:#0c0d10;color:#fff;padding:.9rem 1.2rem;border-radius:.4rem;font-weight:600;width:max-content;max-width:calc(100vw - 2rem)}#dice:empty{display:none}</style><link rel="icon" href="../img/icono.png" /></head>
@@ -29,4 +29,4 @@ boton.addEventListener('click', () => abre(!menu.classList.contains('abierto')))
 document.addEventListener('submit', (e) => { e.preventDefault(); avisa('Esto es una muestra y no guarda nada. En el panel de la demo sí funciona.'); });
 document.addEventListener('click', (e) => { const a = e.target.closest('a[data-no], button[type=button]:not(.top button)'); if (a) { e.preventDefault(); avisa('En la muestra este botón no hace nada. En el panel de la demo sí funciona.'); } });
 pinta();
-}</script></body></html>
+}</script><p style="padding:1.2rem;text-align:center;font-size:.875rem;color:#565b66">© 2026 Trinova Studio. Todos los derechos reservados.</p></body></html>
